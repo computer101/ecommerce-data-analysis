@@ -1,0 +1,3 @@
+delivery,reviewed_orders,avg_rating,low_rating_pct
+late,6379,2.27,62.4
+on_time,89258,4.29,9.3

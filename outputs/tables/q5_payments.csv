@@ -1,0 +1,5 @@
+payment_type,orders,orders_pct,mean_order_value,median_order_value
+credit_card,72785,75.4,166.18,109.41
+boleto,19191,19.9,144.33,93.78
+voucher,3017,3.1,115.71,81.95
+debit_card,1484,1.5,140.41,89.63
