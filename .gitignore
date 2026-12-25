@@ -21,3 +21,6 @@ venv/
 
 # Learning notebook (kept local)
 notebooks/data_cleaning.ipynb
+
+# Code explainer notebooks (kept local)
+notebooks/explain_*.ipynb
